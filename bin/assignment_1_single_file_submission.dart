@@ -23,7 +23,7 @@
 //   - Collections: List, map, reduce, where
 //
 // Usage:
-//   dart run bin/assignment_1_submission.dart
+//   dart run bin/assignment_1_single_file_submission.dart
 //
 // =============================================================================
 //
@@ -33,7 +33,7 @@
 // ✅ CRITERION 1: Program Execution (25 pts)
 // ─────────────────────────────────────────
 //   Requirement : Program runs successfully and prints output to console.
-//   How Met     : Running `dart run bin/assignment_1_submission.dart` executes
+//   How Met     : Running `dart run bin/assignment_1_single_file_submission.dart` executes
 //                 without errors and produces full console output including
 //                 the book dataset summary and filtered results.
 //   Evidence    : See main() in Section 6 — orchestrates all functions and
