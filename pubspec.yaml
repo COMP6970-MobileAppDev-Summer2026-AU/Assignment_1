@@ -1,0 +1,70 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Project  : Assignment 1 — Language Fundamentals
+# Course   : COMP 6910 — Mobile Applications Development - Summer 2026
+# Module   : M1 — Language Fundamentals
+# Track    : Flutter / Dart
+# ─────────────────────────────────────────────────────────────────────────────
+# Developer    : Jahidul Arafat
+# Title        : PhD Student, Department of CSSE
+# Fellowship   : Presidential and Woltosz Graduate Research Fellow
+# Industry     : Former L3 Senior Solution Architect (MLOps), Oracle (Singapore)
+# ─────────────────────────────────────────────────────────────────────────────
+
+name: assignment_1_flutter_dart
+
+description: |
+  A modular command-line Dart application demonstrating core language
+  fundamentals including named records (tuples), higher-order functions,
+  closures, and collections. Built as Assignment 1 for COMP 6910 Mobile
+  Applications Development (Flutter/Dart Track).
+
+  The application analyzes a curated dataset of programming books using
+  a clean modular architecture — separating data models, business logic,
+  display utilities, and the entry point into independent, testable layers.
+
+  Key Concepts Demonstrated:
+    - Dart named records (tuples) for structured data
+    - Summary functions returning multi-value tuples (max, min, average)
+    - Filter functions powered by closures (bool Function(int) condition)
+    - Modular clean architecture (models / data / services / utils)
+    - Unit testing with the Dart test package (24 tests across 3 modules)
+
+  Architecture Layers:
+    - models/   : Book record type definition
+    - data/     : Dataset of 6 real-world programming books
+    - services/ : Business logic — summarizeBooks() and filterBooks()
+    - utils/    : Console output helpers — printSummary() and printFilteredBooks()
+    - bin/      : Entry point — orchestrates services and prints results
+    - test/     : Modular unit tests mirroring the lib/ structure
+
+version: 1.0.0
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Environment
+# ─────────────────────────────────────────────────────────────────────────────
+
+environment:
+  sdk: ^3.12.0
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Dependencies
+# ─────────────────────────────────────────────────────────────────────────────
+
+dependencies:
+  path: ^1.9.0
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Dev Dependencies
+# ─────────────────────────────────────────────────────────────────────────────
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Executables
+# dart run → bin/assignment_1_flutter_dart.dart
+# ─────────────────────────────────────────────────────────────────────────────
+
+executables:
+  assignment_1_flutter_dart:
